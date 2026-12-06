@@ -276,6 +276,7 @@ http://forum.flightgear.org/viewtopic.php?f=4&t=25157
                 <ladder_position_l type ="int">1</ladder_position_l>
 
                 <save-state type="bool">false</save-state>
+                <automatic-mixture type="bool">true</automatic-mixture>
 
             </c172p>
 
@@ -404,6 +405,7 @@ http://forum.flightgear.org/viewtopic.php?f=4&t=25157
             <path>/systems/electrical/save-battery-charge</path>
             <path>/systems/electrical/battery-charge-percent</path>
             <path>/sim/model/c172p/save-state</path>
+            <path>/sim/model/c172p/automatic-mixture</path>
             <path>/engines/active-engine/complex-engine-procedures</path>
             <path>/engines/active-engine/starter-management</path>
             <path>/sim/model/immat</path>

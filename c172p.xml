@@ -1317,6 +1317,15 @@
                 </function>
             </fcs_function>
 
+            <!-- Select before the engine calculation so manual input cannot cause a cutoff. -->
+            <switch name="fcs/selected-mixture">
+                <default value="/controls/engines/current-engine/mixture"/>
+                <test logic="AND" value="engine/auto-mixture">
+                    /sim/model/c172p/automatic-mixture eq 1
+                </test>
+                <output>/controls/engines/current-engine/mixture</output>
+            </switch>
+
             <!-- Mixture unit
                  Used for normal operation.
                  Mixture lever 0.0->1.0 setting is translated to jsbsim internal values.
@@ -1326,7 +1335,7 @@
                     <product>
                     <value>1.27</value> <!-- 1.65 / 1.3 -->
                     <sqrt>
-                        <property>/controls/engines/current-engine/mixture</property>
+                        <property>fcs/selected-mixture</property>
                     </sqrt>
                     </product>
                 </function>

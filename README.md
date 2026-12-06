@@ -17,6 +17,18 @@ Development thread: http://forum.flightgear.org/viewtopic.php?f=4&t=25157
 
 Creating a release: see the [wiki page "Release process and versioning"](https://github.com/Juanvvc/c172p-detailed/wiki/Release-process-and-versioning) how to do a release.
 
+Automatic mixture is enabled by default for both the 160 HP and 180 HP engines.
+Toggle **Cessna C172P > Aircraft Options > Automatic mixture** to return to manual
+control; the choice is saved between sessions. While enabled, mixture follows the
+aircraft's existing density-altitude schedule, including after a flight restart,
+and overrides manual mixture inputs, including idle cutoff. Stop the engine with
+the magnetos, or disable automatic mixture before using mixture cutoff. Other
+engine procedures and failures are unchanged. Disable automatic mixture for
+tutorials and checklists that require manual mixture operation.
+
+Mixture regression tests require the `jsbsim` Python package. Run them with
+`python3 -m unittest discover -s tests`.
+
 ![Cessna 172P](https://user-images.githubusercontent.com/5700795/39962145-773906d4-563e-11e8-8a15-6bfb8b29ef98.png)
 
 For the repository containing the texture files for the liveries and instruments (including their .xcf files), visit: https://github.com/gilbertohasnofb/c172p-detailed-liveries
